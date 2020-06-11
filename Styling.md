@@ -2,7 +2,7 @@
 
 Yes, just use a bitmap font that provides bitmap icons. Most people seem to use [Siji](https://github.com/stark/siji/) these days.
 
-## How do I get the Siji icons so I can paste them into the config?
+## How do I copy Siji icons for pasting into the config?
 
 In the siji repository, do:
 
