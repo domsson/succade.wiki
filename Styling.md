@@ -1,3 +1,7 @@
+## Can I use icons even with vanilla lemonbar?
+
+Yes, just use a bitmap fonts that provides bitmap icons. Most people seem to use [Siji](https://github.com/stark/siji/) these days.
+
 ## How do I get the Siji icons so I can paste them into the config?
 
 In the siji repository, do:
