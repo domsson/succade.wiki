@@ -1,4 +1,4 @@
-## Where can I get the siji UTF-8 icons that I can paste into the config file?
+## How do I get the siji icons so I can paste them into the config?
 
 In the siji repository, do:
 
@@ -9,3 +9,7 @@ Select a character and note the character code at the top. For example, `0x00e01
     echo -e "\ue010"
 
 Copy the character that was printed to your terminal, even if it doesn't show properly (shows up as Tofu / block). Paste this into the config.
+
+## What is the correct font name to get siji to work?
+
+    -wuncon-siji-medium-r-normal--10-100-75-75-c-80-iso10646-1
