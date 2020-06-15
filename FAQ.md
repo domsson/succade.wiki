@@ -1,6 +1,6 @@
 ## Why would I use this over polybar or similar projects?
 
-- Separation of concerns (blocks produce information, lemonbar displays it, succade pipes it)
+- Separation of concerns (blocks produce information, succade pipes it, lemonbar displays it)
 - Resource usage (succade and lemonbar should have a pretty small memory footprint)
 - Minimalism (if you don't need the additional features of other projects)
 
