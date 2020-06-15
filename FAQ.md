@@ -12,6 +12,10 @@ No and yes. A single instance of succade can only run one instance of lemonbar, 
 
 I haven't tested it myself, but I don't see why it wouldn't. Feedback appreciated.
 
-## Will this work with <name-some-other-bar>?
+## Will this work with Wayland?
+
+succade doesn't care what you're running. Displaying things is the bar's job. If you find a lemonbar fork for Wayland (or a different bar that works on Wayland and uses the same interface as lemonbar), then it will work with succade.
+
+## Will this work with "name-some-other-bar"?
 
 If that other bar uses the same interface as lemonbar (in other words, supports the same format specifier and command line arguments), then yes. Otherwise no.
