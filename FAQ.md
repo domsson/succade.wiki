@@ -25,3 +25,7 @@ If that other bar uses the same interface as lemonbar (in other words, supports 
 You can't. succade treats every block (script, program) as one atomic unit that will be styled the same throughout. An underline will always underline all of the block's output, not only part. 
 
 This is an issue for some scenarios. For example, if you want a workspace indicator that shows all of your workspaces, but underlines only the active one. A possible workaround would be to either have your workspace block print a different icon for the active workspace than for inactive workspaces (full vs. empty circle, maybe) and not rely on succade's styling options. Another solution is to split your workspace indicator into three separate blocks: the first showing the inactive workspaces _before_ the active one, the second block showing only the active workspace; the third showing the inactive workspaces _after_ the active one -- this way, you can apply different styles to all three of them but make them look like one.
+
+## Why do you make me install your other library?
+
+Sorry. succade got a bit too complex and I decided to split handling of child processes into a separate library, libkita. This helps with separation of concerns, code re-usability and code complexity. However, it comes at the cost of making the installation more tedious. If you feel strongly about this, let me know. There is the option to make libkita into a header-only library, which I am considering for this reason.
