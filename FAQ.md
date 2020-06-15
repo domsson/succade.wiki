@@ -19,3 +19,7 @@ succade doesn't care what you're running. Displaying things is the bar's job. If
 ## Will this work with "name-some-other-bar"?
 
 If that other bar uses the same interface as lemonbar (in other words, supports the same format specifier and command line arguments), then yes. Otherwise no.
+
+## How to get a workspace block that highlights the active workspace?
+
+There is no easy way to achieve this, as succade treats every block (script, program) as one atomic unit that will be styled the same throughout. An underline will always underline all of the block's output, not only part. One workaround would be to either have your workspace block print a different icon for the active workspace than for inactive workspaces (full vs. empty circle, maybe) and not rely on things like underlines. Another option would be to split your workspace indicator into three separate blocks; one showing the inactive workspaces _before_ the active one, the second block showing only the active workspace; the third shows the inactive workspaces _after_ the active one -- this way, you can apply different styles to all three of them but make them look like one.
