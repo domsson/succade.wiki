@@ -1,4 +1,4 @@
-## Why would I use succade + lemonbar over polybar or similar projects?
+## Why would I use this over polybar or similar projects?
 
 - Separation of concerns (blocks produce information, lemonbar displays it, succade is the middleman)
 - Resource usage (succade and lemonbar should have a pretty small memory footprint)
